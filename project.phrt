@@ -1,0 +1,6 @@
+// A small library that the tests of the thrust compiler clone from a git server.
+project "librepo" as version "1.0.0" end
+
+static_library librepo as
+  main "src/librepo.thrt"
+end

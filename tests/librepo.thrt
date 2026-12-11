@@ -1,0 +1,4 @@
+addin "librepo"
+
+test "answer" assert "the answer is 42" librepo::answer 42 = end end
+test "twice" assert "twice 21 is 42" 21 librepo::twice 42 = end end
